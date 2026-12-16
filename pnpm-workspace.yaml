@@ -9,3 +9,6 @@ minimumReleaseAge: 4320
 
 # Prevent installation of packages where trust level decreases
 trustPolicy: no-downgrade
+trustPolicyExclude:
+  # Transitive dependency of @shopify/cli-kit, published without provenance since 1.2.4
+  - '@vercel/detect-agent@1.2.5'

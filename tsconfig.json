@@ -12,12 +12,12 @@
     "noEmit": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
-    "baseUrl": ".",
+    "types": ["vite/client"],
     "checkJs": true,
     "allowJs": true,
     "paths": {
-      "@/*": ["frontend/*"],
-      "~/*": ["frontend/*"]
+      "@/*": ["./frontend/*"],
+      "~/*": ["./frontend/*"]
     }
   },
   "exclude": ["assets"]
