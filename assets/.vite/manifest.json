@@ -1,6 +1,6 @@
 {
   "frontend/entrypoints/theme.css": {
-    "file": "theme.DRSpGVf2.min.css",
+    "file": "theme.Uop5wAFt.min.css",
     "name": "theme",
     "names": [
       "theme.css"
@@ -9,7 +9,7 @@
     "isEntry": true
   },
   "frontend/entrypoints/theme.js": {
-    "file": "theme.Bni1Lpio.min.js",
+    "file": "theme.P2Xu9kJm.min.js",
     "name": "theme",
     "src": "frontend/entrypoints/theme.js",
     "isEntry": true
