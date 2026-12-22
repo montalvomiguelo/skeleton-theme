@@ -1,7 +1,6 @@
 # Control whether packages can run postinstall scripts. We disallow this to avoid the security risk
 # of running third-party code on install.
 allowBuilds:
-  esbuild: false
   protobufjs: false
 
 # Wait until three days after release to install new versions of packages
