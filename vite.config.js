@@ -4,7 +4,7 @@ import tailwindcss from '@tailwindcss/vite';
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  plugins: [shopify(), tailwindcss()],
+  plugins: [shopify({ tunnel: true }), tailwindcss()],
   build: {
     rollupOptions: {
       output: {
